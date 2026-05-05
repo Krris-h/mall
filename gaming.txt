@@ -1,0 +1,9 @@
+TicTacToe 2 Player : 100
+Snake Game : 50
+Snake Game : 50
+Snake Game : 50
+Snake Game : 50
+TicTacToe Smart AI : 50
+TicTacToe Smart AI : 50
+Snake Game : 50
+Snake Game : 50

@@ -1,0 +1,16 @@
+
+--- New Order ---
+Thali x 2 = 300
+Final Total: 315
+
+--- New Order ---
+Burger x 3 = 300
+Final Total: 315
+
+--- New Order ---
+Burger x 4 = 400
+Final Total: 420
+
+--- New Order ---
+Burger x 4 = 400
+Final Total: 420
